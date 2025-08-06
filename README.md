@@ -1,6 +1,5 @@
 ﻿# CC Small factorials
 
-Here’s a Python program that reads multiple test cases and computes the factorial for each input integer:
 
 ```python
 import math
@@ -42,3 +41,4 @@ for _ in range(t):
 ```
 
 This code handles values up to `100!` without overflow because Python supports arbitrarily large integers.
+
